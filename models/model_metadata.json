@@ -1,0 +1,10 @@
+{
+    "model": "Random Forest Regressor",
+    "n_estimators": 150,
+    "max_depth": 12,
+    "test_size": 0.2,
+    "MAE": 4.277118119580635,
+    "RMSE": 5.366584911351368,
+    "R2_Score": 0.6398352152828009,
+    "target": "Final_Academic_Score"
+}
